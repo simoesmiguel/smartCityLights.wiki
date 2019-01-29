@@ -12,7 +12,7 @@ The purple wires are related to checking the led failure/open circuit and the ye
 
 To reproduce the movement of someone we are using a potentiometer per cell. It’s important to notice that the A4 and A5 pins of the Arduino board are reserved to the I2C connection which is not represented in this diagram to keep it more simple to understand and visualize.  
 
-**# Overall architecture of the software in the controller and lamps**
+**#Overall architecture of the software in the controller and lamps**
 
 Our implementation of the system can be divided into three main blocks :  
 * Event  processing
