@@ -26,7 +26,7 @@ If any movement was predicted, the function returns true, otherwise, it returns 
 
 Now, addressing other important and intelligent function of our system, the _**neighbors()**_ function is responsible for calculating the address and the coordinates of all neighbor cells given any two coords X and Y. And this is an extremely relevant work because without it most of our system would not work. Any time that a message is sent, this function is called and only after it, the message’s body is filled with all the parameters.
 
-To make this function more general it allows passing an extra argument which is the howMany argument that expresses the number of neighbors that we want to calculate. This is useful because depending on the context of the message, the number of neighbors will be different (for instance, for the clock synchronization process we just want to send the clock to four neighbors).
+To make this function more general it allows passing an extra argument which is the **howMany** argument that expresses the number of neighbors that we want to calculate. This is useful because depending on the context of the message, the number of neighbors will be different (for instance, for the clock synchronization process we just want to send the clock to four neighbors).
 In the next image, we can see this function.
 
 
@@ -42,11 +42,11 @@ In the setup function, the function _**clockSync()**_ is called in order to send
 ![](https://i.imgur.com/AAwd9Ut.png)
 
 
-At the same time, the arduino is receiving similar messages from its neighbors and it saves the difference between its clock and the neighbors clock t an array. 
+At the same time, the Arduino is receiving similar messages from its neighbors and it saves the difference between its clock and the neighbor's clock in an array. 
 
 ![](https://i.imgur.com/LzE1naI.png)
 
-After the first 5 seconds for clock synchronization, the arduino calculates the average of all the elements of the array timestampsDifferences and saves this value in a global variable so it could access to it in any part of the code. For instance, when a message is sent,  in the timestamp field, instead of putting the **millis()** value, we put the **millis() - avg_difference** value. 
+After the first 5 seconds for clock synchronization, the Arduino calculates the average of all the elements of the array _**timestampsDifferences**_ and saves this value in a global variable so it could access to it in any part of the code. For instance, when a message is sent,  in the timestamp field, instead of putting the **millis()** value, we put the **millis() - avg_difference** value. 
 
 ![](https://i.imgur.com/X0olC3a.png)
 
