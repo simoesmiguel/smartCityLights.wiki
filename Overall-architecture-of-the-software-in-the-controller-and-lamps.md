@@ -1,4 +1,4 @@
-# Overall architecture of the software in the controller and lamps
+**Overall architecture of the software in the controller and lamps**
 
 Our implementation of the system can be divided into three main blocks :  
 * Event  processing
