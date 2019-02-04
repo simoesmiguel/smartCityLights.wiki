@@ -3,8 +3,7 @@ The aim of this project is to implement an IoT system which is able to detect th
 In order to exhibit a realistic behavior, the public lights were replaced by LEDs. All public lights have their own controllers which are interconnected via an I2C bus.
 
 
-![](https://imgur.com/a/4jqcnqJ)
-
+![circuit](https://i.imgur.com/siBXSEL.png)
 
 This image represents the circuit diagram of the system, the blue, and the orange wires are required to reproduce the coordinates of the cells. To represent the X we just need to plugin/off the 4 left orange wires, and to represent the Y value we plugin/off the 4 right orange wires. The left red LED coordinates will be represented by the X and, and the right LED coordinates are represented by (X+1, Y).
 
